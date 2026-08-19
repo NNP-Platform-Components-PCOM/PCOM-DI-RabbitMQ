@@ -7,8 +7,8 @@ RabbitMQ 4.2.0 with the management plugin. Part of the NNP Data Ingestion (DI) /
 Published to Docker Hub on every push to `main`:
 
 ```
-docker.io/nubons/pcom-di-rabbitmq:4.2.0-v1
-docker.io/nubons/pcom-di-rabbitmq:latest
+docker.io/nubonativesolution/pcom-di-rabbitmq:4.2.0-v1
+docker.io/nubonativesolution/pcom-di-rabbitmq:latest
 ```
 
 Architecture: `linux/amd64`.
